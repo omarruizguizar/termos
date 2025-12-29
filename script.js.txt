@@ -1,0 +1,18 @@
+// Función para filtrar productos
+document.getElementById('buscador').addEventListener('input', (e) => {
+    const termino = e.target.value.toLowerCase();
+    const productos = document.querySelectorAll('.card');
+
+    productos.forEach(producto => {
+        const nombre = producto.getAttribute('data-nombre').toLowerCase();
+        producto.style.display = nombre.includes(termino) ? 'block' : 'none';
+    });
+});
+
+// Función para enviar mensaje de WhatsApp
+function pedir(nombreProducto) {
+    const telefono = "529611368362"; // REEMPLAZA CON TU NÚMERO
+    const mensaje = `Hola! Me interesa comprar: ${nombreProducto}`;
+    const url = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
+    window.open(url, '_blank');
+}

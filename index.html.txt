@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Pro - Mi Negocio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mi Tienda Digital</h1>
+        <p>Selecciona un producto para ordenar</p>
+    </header>
+
+    <main class="container">
+        <input type="text" id="buscador" placeholder="¿Qué estás buscando?">
+        
+        <div class="grid" id="contenedor-productos">
+            <article class="card" data-nombre="Café Americano">
+                <div class="info">
+                    <h3>Café Americano</h3>
+                    <p class="precio">$2.50</p>
+                    <button class="btn-whatsapp" onclick="pedir('Café Americano')">Pedir ahora</button>
+                </div>
+            </article>
+
+            <article class="card" data-nombre="Capuchino">
+                <div class="info">
+                    <h3>Capuchino</h3>
+                    <p class="precio">$3.50</p>
+                    <button class="btn-whatsapp" onclick="pedir('Capuchino')">Pedir ahora</button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
